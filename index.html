@@ -301,6 +301,17 @@ h1 .g{color:var(--peach);-webkit-text-stroke:2px var(--ink);paint-order:stroke f
 @media(max-width:1040px){.nv{flex-wrap:wrap;gap:8px 12px;padding-top:10px;padding-bottom:8px}.links{order:3;width:100%;overflow-x:auto;scrollbar-width:none;gap:6px}.links::-webkit-scrollbar{display:none}.links a{white-space:nowrap;padding:7px 14px;font-size:.92rem;background:rgba(0,0,0,.05)}.logo{font-size:1.05rem}nav.top .btn{padding:9px 16px;font-size:.9rem}html{scroll-padding-top:104px}}
 .at h2{text-wrap:balance}
 .rn b{color:var(--ink)}@media(max-width:900px){.av{overflow-x:clip}}
+.st2{padding-bottom:0}.stg2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.stc{position:relative;display:grid;gap:10px;align-content:start;border-radius:28px;padding:30px;text-decoration:none;overflow:hidden;color:#fff;transition:transform .3s}
+.stc:hover{transform:translateY(-6px) rotate(-.4deg)}.stc.dark{background:var(--ink)}.stc.blue{background:var(--blue)}
+.stc small{letter-spacing:.14em;text-transform:uppercase;font-weight:800;font-size:.75rem;color:var(--peach)}
+.stc h3{font-size:clamp(1.5rem,3vw,2.1rem)}.stc p{opacity:.8}
+.stc .btn{justify-self:start;background:var(--peach);color:var(--ink);margin-top:6px}.stc:hover .btn{background:#fff}
+.mdots{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;margin-bottom:10px}.mdots i{aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.15);animation:wv 2.6s ease-in-out infinite;animation-delay:calc(var(--n)*50ms)}
+@keyframes wv{40%{background:var(--peach);scale:1.25}}
+.mbars{display:flex;align-items:flex-end;gap:8px;height:80px;margin-bottom:10px}.mbars i{flex:1;border-radius:8px 8px 0 0;background:var(--peach);height:var(--h);transform-origin:bottom;animation:gr 3s ease-in-out infinite;animation-delay:calc(var(--n)*120ms)}
+@keyframes gr{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@media(max-width:760px){.stg2{grid-template-columns:1fr}.stc{padding:24px}}
 </style>
 </head>
 <body><script>document.documentElement.className="js"</script>
@@ -367,6 +378,15 @@ h1 .g{color:var(--peach);-webkit-text-stroke:2px var(--ink);paint-order:stroke f
 <dialog id="lb"><form method="dialog"><button class="x" aria-label="Close">✕</button></form><img id="lbi" alt="Dashboard screenshot"></dialog>
 </section>
 
+<section id="stories" class="st2"><div class="wrap">
+<span class="kick">Case studies</span>
+<h2>Stories behind the numbers</h2>
+<p class="sub">Two short, scrollable stories: what small ad budgets taught me, and how two blogs started showing up on Google.</p>
+<div class="stg2">
+<a class="stc dark" href="case-study-meta-ads.html"><div class="mdots" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i><i style="--n:16"></i><i style="--n:17"></i><i style="--n:18"></i><i style="--n:19"></i><i style="--n:20"></i><i style="--n:21"></i><i style="--n:22"></i><i style="--n:23"></i><i style="--n:24"></i><i style="--n:25"></i><i style="--n:26"></i><i style="--n:27"></i><i style="--n:28"></i><i style="--n:29"></i><i style="--n:30"></i><i style="--n:31"></i><i style="--n:32"></i><i style="--n:33"></i><i style="--n:34"></i><i style="--n:35"></i><i style="--n:36"></i><i style="--n:37"></i><i style="--n:38"></i><i style="--n:39"></i></div><small>Story 01 · Meta ads</small><h3>Six campaigns. $28.83. One honest lesson.</h3><p>What tiny budgets taught me about reach, followers, visits and conversations.</p><span class="btn">Read the story →</span></a>
+<a class="stc blue" href="case-study-seo.html"><div class="mbars" aria-hidden="true"><i style="--n:0;--h:40%"></i><i style="--n:1;--h:65%"></i><i style="--n:2;--h:50%"></i><i style="--n:3;--h:80%"></i><i style="--n:4;--h:60%"></i><i style="--n:5;--h:95%"></i><i style="--n:6;--h:75%"></i></div><small>Story 02 · SEO</small><h3>Two blogs. One week on Google.</h3><p>How two websites reached page one, and what it takes to climb higher.</p><span class="btn">Read the story →</span></a>
+</div></div></section>
+
 <section id="about" class="ab"><div class="wrap abg">
 <div class="av rv"><div class="orbit">
 <div class="arm" style="--a:0deg"><b>4+ yrs UI/UX</b></div><div class="arm" style="--a:90deg"><b>1+ yr Marketing</b></div><div class="arm" style="--a:180deg"><b>AI-powered</b></div><div class="arm" style="--a:270deg"><b>Meta Ads</b></div>
@@ -382,7 +402,7 @@ h1 .g{color:var(--peach);-webkit-text-stroke:2px var(--ink);paint-order:stroke f
 <div class="tl"><div><b data-to="4">0</b> brands worked with</div><div><b data-to="6">0</b> ad campaigns tested, each under $10</div></div>
 </div>
 <div class="chips rv"><span style="--i:0">UI/UX design</span><span style="--i:1">Responsive web design</span><span style="--i:2">Meta Ads</span><span style="--i:3">SEO</span><span style="--i:4">Canva creatives</span><span style="--i:5">Simple video</span><span style="--i:6">AI marketing</span><span style="--i:7">Automation</span></div>
-<div class="cta rv"><a class="btn wa2" href="https://wa.me/94757676542?text=Hi%20Pasindu%2C%20I%27d%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.4-.4.4c-.1.1-.3.3-.1.5.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>Chat on WhatsApp</a><a class="btn alt" href="#results">See my results</a></div>
+<div class="cta rv"><a class="btn wa2" href="https://wa.me/94XXXXXXXXX?text=Hi%20Pasindu%2C%20I%27d%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1-1.3-1-2.5s.6-1.8.9-2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.4-.4.4c-.1.1-.3.3-.1.5.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>Chat on WhatsApp</a><a class="btn alt" href="#results">See my results</a></div>
 </div></div></section>
 
 <section style="padding-top:0"><div class="wrap">
@@ -452,9 +472,9 @@ h1 .g{color:var(--peach);-webkit-text-stroke:2px var(--ink);paint-order:stroke f
 <div class="contact" id="contact">
 <h2>Let's grow <span class="p">your business.</span></h2>
 <p>Message me and I'll reply with a free audit and first ideas.</p>
-<div class="cbtns"><a class="btn wa" href="https://wa.me/94757676542?text=Hi%20Pasindu%2C%20I%20need%20help%20with%20digital%20marketing." target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn ml" href="mailto:pasindu.uiux@gmail.com?subject=Digital%20marketing%20enquiry">Send an email</a></div>
+<div class="cbtns"><a class="btn wa" href="https://wa.me/94XXXXXXXXX?text=Hi%20Pasindu%2C%20I%20need%20help%20with%20digital%20marketing." target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn ml" href="mailto:hello@yourdomain.com?subject=Digital%20marketing%20enquiry">Send an email</a></div>
 </div>
-<footer><span>© 2026 Pasindu Madhushanka. Digital marketing and web design.</span><span>pasindu.uiux@gmail.com</span></footer>
+<footer><span>© 2026 Pasindu Madhushanka. Digital marketing and web design.</span><span>hello@yourdomain.com</span></footer>
 </div>
 
 <script>
